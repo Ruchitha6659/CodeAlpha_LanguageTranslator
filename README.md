@@ -26,21 +26,9 @@ A web-based Language Translation Tool that allows users to enter text, select so
 | MyMemory Translation API | Real-time text translation |
 
 ---
-
-## 🔑 About the Translation API
-
-Initially, the task suggested using Google Translate API or Microsoft Translator. I explored both options:
-
-- **Google Cloud Translation API** — requires a credit card for account verification, which I didn't have access to.
-- **Microsoft Azure Translator** — requires Azure for Students verification, which had signup issues on my end.
-
-After discussing this with my mentor, I got approval to use a **free translation API** instead. I chose **MyMemory Translation API**, a real, production-grade REST API that:
-- Requires no API key or credit card
-- Supports 50+ languages
-- Returns JSON responses with translated text
-
-**Mentor approval screenshot is included in the repo / available on request.**
-
+## API Used
+**MyMemory Translation API** (free, no key required)
+Endpoint: https://api.mymemory.translated.net/get
 ---
 
 ## 📂 Project Structure
